@@ -2,7 +2,7 @@
 
 Solve any two of voltage, current, resistance and power in DC or single-phase AC, with fuse size, safe wire gauge and resistor wattage.
 
-Free tool: https://theyieldgrid.com/ohms-law-calculator/
+Free tool: [The Yield Grid](https://theyieldgrid.com/ohms-law-calculator/)
 
 ## 1. Automotive 12 V, 15 A circuit
 
@@ -28,6 +28,4 @@ Result: 8.33 A, 14.40 Ω, 15 A fuse, 18 AWG wire.
 
 ## Try it
 
-Run your own two known values through the calculator for the exact figure:
-
-https://theyieldgrid.com/ohms-law-calculator/
+Run your own two known values through the calculator for the exact figure.
